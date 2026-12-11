@@ -325,6 +325,15 @@ button {
 .who-role {
   font-size: 0.925rem;
   color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a.who-role:hover,
+a.who-role:focus-visible {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .hello h1 {
@@ -342,7 +351,7 @@ button {
   color: var(--soft);
 }
 
-/* ─── Projects ─── */
+/* ─── Products ─── */
 
 /* Large fixed gaps (not tied to screen height), so sections never crowd
    each other and the page reads as calm, separate stops. */
@@ -351,14 +360,14 @@ button {
   padding-bottom: 3rem;
 }
 
-/* The "Projects" link lands on the heading, not on the empty space above it. */
+/* The "Products" link lands on the heading, not on the empty space above it. */
 .anchor {
   scroll-margin-top: 4.5rem;
 }
 
 /* Contact fills a whole screen with its content centred. That way jumping to
    it (from the photo or the Contact button) always lines up with the top of
-   the screen, instead of stopping early with the end of Projects showing. */
+   the screen, instead of stopping early with the end of Products showing. */
 .contact {
   display: flex;
   flex-direction: column;
@@ -892,7 +901,7 @@ button {
     line-height: 1.75;
   }
 
-  /* Stacked, the intro sits right above Projects: keep a wide pause. */
+  /* Stacked, the intro sits right above Products: keep a wide pause. */
   .work {
     padding-top: clamp(180px, 30vw, 240px);
     /* On touch the project list is simply there: no fade/slide-in while

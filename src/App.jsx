@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
-import { PROJECTS, SITE, SOCIALS } from './data/content';
+import { PRODUCTS, SITE, SOCIALS } from './data/content';
 import {
   ArrowUpRightIcon,
   CheckIcon,
@@ -42,7 +42,7 @@ function isTouchTap(event) {
   return pointer === 'mouse' && navigator.maxTouchPoints > 0 && window.innerWidth <= 900;
 }
 
-// On phones a tapped project plays a short arrow animation first, then opens.
+// On phones a tapped product plays a short arrow animation first, then opens.
 // Desktop clicks, keyboard, modified clicks (new tab, etc.) and
 // reduced-motion visitors open straight away.
 function openProject(event) {
@@ -92,7 +92,7 @@ function App() {
           {SITE.name}
         </a>
         <nav className="top-nav" aria-label="Main navigation">
-          <a href="#projects">Projects</a>
+          <a href="#products">Products</a>
           <a href="#contact" className="top-link">
             Contact
           </a>
@@ -139,7 +139,9 @@ function App() {
               </ul>
               <p className="who">
                 <span className="who-name">{SITE.name}</span>
-                <span className="who-role">{SITE.role}</span>
+                <a className="who-role" href={SITE.company} {...external}>
+                  {SITE.role}
+                </a>
               </p>
             </div>
           </div>
@@ -152,13 +154,13 @@ function App() {
           </div>
         </section>
 
-        <section className="work wrap reveal" aria-labelledby="projects-title">
-          <div id="projects" className="anchor">
-            <h2 className="eyebrow" id="projects-title">
-              Projects
+        <section className="work wrap reveal" aria-labelledby="products-title">
+          <div id="products" className="anchor">
+            <h2 className="eyebrow" id="products-title">
+              Products
             </h2>
             <ul className="work-list">
-              {PROJECTS.map((p, i) => (
+              {PRODUCTS.map((p, i) => (
                 <li key={p.title}>
                   <a href={p.href} {...external} onClick={openProject}>
                     <span className="work-no">{String(i + 1).padStart(2, '0')}</span>

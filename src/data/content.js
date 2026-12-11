@@ -2,16 +2,17 @@
 
 export const SITE = {
   name: 'Muhammad Saad',
-  role: 'Engineering Undergrad',
-  email: 'saad.tatakae@gmail.com',
+  role: 'Founder @DevScratchpad',
+  company: 'https://www.devscratchpad.tech/about',
+  email: 'saad@devscratchpad.tech',
   whatsapp: 'https://wa.me/message/SEUXWPS46POGF1?src=qr',
   intro:
-    'I’m a chemical engineering undergraduate. In my spare time I build small AI tools for people who work with coding agents. I’m still learning, and this is what I’ve made so far.',
+    'I’m the founder of DevScratchpad. I build tools that make Claude and coding agents work better, starting with Skill Graph, my idea for designing multi-agent skills as a graph. Here is what we have shipped so far.',
 };
 
 const DSP = 'https://www.devscratchpad.tech';
 
-export const PROJECTS = [
+export const PRODUCTS = [
   {
     title: 'AI Skill Studio',
     desc: 'Rule files for coding agents',
@@ -21,6 +22,11 @@ export const PROJECTS = [
     title: 'Skill Graph',
     desc: 'Multi-agent skills as a graph',
     href: `${DSP}/graph`,
+  },
+  {
+    title: 'My Level',
+    desc: 'Study connector for Claude',
+    href: `${DSP}/my-level`,
   },
   {
     title: 'sg-sem',

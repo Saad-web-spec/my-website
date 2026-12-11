@@ -1,7 +1,7 @@
 # M.Saad — Engineering × AI × Space Portfolio
 
 A modern personal portfolio and community hub built with React + Vite to showcase:
-- Chemical engineering journey
+- Founder of DevScratchpad
 - Open-source AI exploration
 - Space-science passion
 - Student community initiatives
